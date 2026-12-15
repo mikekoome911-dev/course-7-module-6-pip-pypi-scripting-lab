@@ -1,0 +1,13 @@
+certifi==2026.11.20
+charset-normalizer==3.5.3
+distlib==0.4.5
+filelock==4.5.3
+idna==3.22
+packaging==26.4
+pipenv==2026.13.0
+platformdirs==4.14.10
+python-discovery==1.9.12
+requests==2.34.2
+setuptools==84.2.1
+urllib3==2.8.1
+virtualenv==21.17.5
